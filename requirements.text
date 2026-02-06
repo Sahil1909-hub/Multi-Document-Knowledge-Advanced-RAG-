@@ -1,0 +1,11 @@
+langchain
+langchain_google_genai
+langchain-community
+langchain_classic
+pypdf
+Chromadb
+python-dotenv
+langchain_core
+sentence-transformers
+accelerate
+dotenv
